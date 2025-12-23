@@ -1,0 +1,19 @@
+{
+  "name": "modulo-04-01-clases-objetos",
+  "version": "1.0.0",
+  "description": "Ejercicio practico de Clases y Objetos en JavaScript",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "clases",
+    "objetos",
+    "poo",
+    "javascript",
+    "es6"
+  ],
+  "author": "Tu Nombre",
+  "license": "MIT"
+}
